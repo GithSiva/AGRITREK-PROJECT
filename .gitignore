@@ -1,0 +1,13 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Dependencies
+vendor/
+node_modules/
